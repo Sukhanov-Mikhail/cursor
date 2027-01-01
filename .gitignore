@@ -1,0 +1,10 @@
+# Family photos must never enter this public repository.
+media/*.jpg
+media/*.jpeg
+media/*.png
+media/*.webp
+postcard-link/__cursor/assets/
+*.jpg
+*.jpeg
+*.png
+*.webp
